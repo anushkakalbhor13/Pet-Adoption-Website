@@ -1,0 +1,53 @@
+p{color: #000;}
+.one{
+   
+    color:rgb(17, 16, 16);
+    text-align: center;
+}
+p{
+    color:rgb(165, 207, 13);
+    text-decoration: solid;
+    text-align: center;
+}
+h3{
+    color:crimson;
+    text-align: center;
+}
+h2{
+    text-align: center;
+    color:#000;
+  
+}
+#para1{
+    text-align: center;
+    color: blue;
+}
+.center{
+    text-align: center;
+    color: #0ed7ee; 
+}
+div{
+background-color: #0ed7ee;
+width:300px;
+border:5px solid red;
+padding:100px;
+
+}
+span{
+    background-color: #0ed7ee;
+    width:300px;
+    border:5px solid red;
+    padding:100px;
+}
+
+body{
+
+    background-image:url("mit.jpg");
+    background-repeat: no-repeat;
+    background-color:rgb(16, 188, 223);
+    background-image: url("OIP.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment:local;
+
+}
